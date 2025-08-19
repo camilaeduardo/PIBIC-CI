@@ -1,0 +1,2038 @@
+{
+   "capinfo":{
+      "Sala":10,
+      "Laboratório":10,
+      "Lab Hardware":10
+   },
+   "locations":{
+      "CI 304":{
+         "capacidade":70,
+         "tipo":"Sala",
+         "preferencias":{
+            "CI-DSC":5,
+            "CI-DCC":5,
+            "CCSA - DA":5,
+            "CCEN-DM":2,
+            "CI - DI":2,
+            "CCEN-DE":2,
+            "CCEN-DF":2,
+            "CCHLA - DF":2,
+            "CTDR - DGA":1
+         },
+         "situacao":"Desconhecida",
+         "excecao":""
+      },
+      "CI 101":{
+         "capacidade":60,
+         "tipo":"Sala",
+         "preferencias":{
+            "CI-DSC":5,
+            "CI-DCC":5,
+            "CCSA - DA":5,
+            "CCEN-DM":2,
+            "CI - DI":2,
+            "CCEN-DE":2,
+            "CCEN-DF":2,
+            "CCHLA - DF":2,
+            "CTDR - DGA":1
+         },
+         "situacao":"Desconhecida",
+         "excecao":""
+      },
+      "CI 309":{
+         "capacidade":15,
+         "tipo":"Laboratório",
+         "preferencias":{
+            "CI-DSC":5,
+            "CI-DCC":5,
+            "CCSA - DA":5,
+            "CCEN-DM":2,
+            "CI - DI":2,
+            "CCEN-DE":2,
+            "CCEN-DF":2,
+            "CCHLA - DF":2,
+            "CTDR - DGA":1
+         },
+         "situacao":"Desconhecida",
+         "excecao":""
+      },
+      "CI T07":{
+         "capacidade":60,
+         "tipo":"Laboratório",
+         "preferencias":{
+            "CI-DSC":5,
+            "CI-DCC":5,
+            "CCSA - DA":5,
+            "CCEN-DM":2,
+            "CI - DI":2,
+            "CCEN-DE":2,
+            "CCEN-DF":2,
+            "CCHLA - DF":2,
+            "CTDR - DGA":1
+         },
+         "situacao":"Terreo",
+         "excecao":""
+      },
+      "LIEPE 04":{
+         "capacidade":70,
+         "tipo":"Sala",
+         "preferencias":{
+            "CI-DSC":5,
+            "CI-DCC":5,
+            "CCSA - DA":5,
+            "CCEN-DM":2,
+            "CI - DI":2,
+            "CCEN-DE":2,
+            "CCEN-DF":2,
+            "CCHLA - DF":2,
+            "CTDR - DGA":1
+         },
+         "situacao":"Desconhecida",
+         "excecao":""
+      },
+      "LIEPE 05-06":{
+         "capacidade":70,
+         "tipo":"Sala",
+         "preferencias":{
+            "CI-DSC":5,
+            "CI-DCC":5,
+            "CCSA - DA":5,
+            "CCEN-DM":2,
+            "CI - DI":2,
+            "CCEN-DE":2,
+            "CCEN-DF":2,
+            "CCHLA - DF":2,
+            "CTDR - DGA":1
+         },
+         "situacao":"Desconhecida",
+         "excecao":""
+      },
+      "CI 107":{
+         "capacidade":28,
+         "tipo":"Sala",
+         "preferencias":{
+            "CI-DSC":5,
+            "CI-DCC":5,
+            "CCSA - DA":5,
+            "CCEN-DM":2,
+            "CI - DI":2,
+            "CCEN-DE":2,
+            "CCEN-DF":2,
+            "CCHLA - DF":2,
+            "CTDR - DGA":1
+         },
+         "situacao":"Desconhecida",
+         "excecao":""
+      },
+      "CTDR C108":{
+         "capacidade":60,
+         "tipo":"Sala",
+         "preferencias":{
+            "CI-DSC":1,
+            "CCEN-DM":1,
+            "CI - DI":1,
+            "CI-DCC":1,
+            "CCEN-DF":1,
+            "CCSA - DA":1,
+            "CCEN-DE":1,
+            "CCHLA - DF":1,
+            "CTDR - DGA":1
+         },
+         "situacao":"Desconhecida",
+         "excecao":""
+      },
+      "LIEPE Lab Hardware":{
+         "capacidade":30,
+         "tipo":"Lab Hardware",
+         "preferencias":{
+            "CI-DSC":5,
+            "CI-DCC":5,
+            "CCSA - DA":5,
+            "CCEN-DM":2,
+            "CI - DI":2,
+            "CCEN-DE":2,
+            "CCEN-DF":2,
+            "CCHLA - DF":2,
+            "CTDR - DGA":1
+         },
+         "situacao":"Desconhecida",
+         "excecao":""
+      },
+      "CI 102":{
+         "capacidade":60,
+         "tipo":"Sala",
+         "preferencias":{
+            "CI-DSC":5,
+            "CI-DCC":5,
+            "CCSA - DA":5,
+            "CCEN-DM":2,
+            "CI - DI":2,
+            "CCEN-DE":2,
+            "CCEN-DF":2,
+            "CCHLA - DF":2,
+            "CTDR - DGA":1
+         },
+         "situacao":"Desconhecida",
+         "excecao":""
+      },
+      "CI 308":{
+         "capacidade":28,
+         "tipo":"Sala",
+         "preferencias":{
+            "CI-DSC":5,
+            "CI-DCC":5,
+            "CCSA - DA":5,
+            "CCEN-DM":2,
+            "CI - DI":2,
+            "CCEN-DE":2,
+            "CCEN-DF":2,
+            "CCHLA - DF":2,
+            "CTDR - DGA":1
+         },
+         "situacao":"Desconhecida",
+         "excecao":""
+      },
+      "CI 311":{
+         "capacidade":28,
+         "tipo":"Sala",
+         "preferencias":{
+            "CI-DSC":5,
+            "CI-DCC":5,
+            "CCSA - DA":5,
+            "CCEN-DM":2,
+            "CI - DI":2,
+            "CCEN-DE":2,
+            "CCEN-DF":2,
+            "CCHLA - DF":2,
+            "CTDR - DGA":1
+         },
+         "situacao":"Desconhecida",
+         "excecao":""
+      },
+      "CI Auditório":{
+         "capacidade":60,
+         "tipo":"Sala",
+         "preferencias":{
+            "CI-DSC":2,
+            "CI - DI":2,
+            "CI-DCC":2,
+            "CCSA - DA":1,
+            "CCEN-DF":1,
+            "CCEN-DM":1,
+            "CCEN-DE":1,
+            "CCHLA - DF":1,
+            "CTDR - DGA":1
+         },
+         "situacao":"Desconhecida",
+         "excecao":""
+      },
+      "CI SB01":{
+         "capacidade":70,
+         "tipo":"Sala",
+         "preferencias":{
+            "CI-DSC":5,
+            "CI-DCC":5,
+            "CCSA - DA":5,
+            "CCEN-DM":2,
+            "CI - DI":2,
+            "CCEN-DE":2,
+            "CCEN-DF":2,
+            "CCHLA - DF":2,
+            "CTDR - DGA":1
+         },
+         "situacao":"Terreo",
+         "excecao":""
+      },
+      "CI T03":{
+         "capacidade":60,
+         "tipo":"Sala",
+         "preferencias":{
+            "CI-DSC":5,
+            "CI-DCC":5,
+            "CCSA - DA":5,
+            "CCEN-DM":2,
+            "CI - DI":2,
+            "CCEN-DE":2,
+            "CCEN-DF":2,
+            "CCHLA - DF":2,
+            "CTDR - DGA":1
+         },
+         "situacao":"Terreo",
+         "excecao":""
+      },
+      "LIEPE 07":{
+         "capacidade":70,
+         "tipo":"Sala",
+         "preferencias":{
+            "CI-DSC":5,
+            "CI-DCC":5,
+            "CCSA - DA":5,
+            "CCEN-DM":2,
+            "CI - DI":2,
+            "CCEN-DE":2,
+            "CCEN-DF":2,
+            "CCHLA - DF":2,
+            "CTDR - DGA":1
+         },
+         "situacao":"Desconhecida",
+         "excecao":""
+      },
+      "CI 105":{
+         "capacidade":36,
+         "tipo":"Laboratório",
+         "preferencias":{
+            "CI-DSC":5,
+            "CI-DCC":5,
+            "CCSA - DA":5,
+            "CCEN-DM":2,
+            "CI - DI":2,
+            "CCEN-DE":2,
+            "CCEN-DF":2,
+            "CCHLA - DF":2,
+            "CTDR - DGA":1
+         },
+         "situacao":"Desconhecida",
+         "excecao":""
+      },
+      "CI 307":{
+         "capacidade":28,
+         "tipo":"Sala",
+         "preferencias":{
+            "CI-DSC":5,
+            "CI-DCC":5,
+            "CCSA - DA":5,
+            "CCEN-DM":2,
+            "CI - DI":2,
+            "CCEN-DE":2,
+            "CCEN-DF":2,
+            "CCHLA - DF":2,
+            "CTDR - DGA":1
+         },
+         "situacao":"Desconhecida",
+         "excecao":""
+      },
+      "CI 106":{
+         "capacidade":60,
+         "tipo":"Laboratório",
+         "preferencias":{
+            "CI-DSC":5,
+            "CI-DCC":5,
+            "CCSA - DA":5,
+            "CCEN-DM":2,
+            "CI - DI":2,
+            "CCEN-DE":2,
+            "CCEN-DF":2,
+            "CCHLA - DF":2,
+            "CTDR - DGA":1
+         },
+         "situacao":"Desconhecida",
+         "excecao":""
+      },
+      "CI 306":{
+         "capacidade":28,
+         "tipo":"Sala",
+         "preferencias":{
+            "CI-DSC":5,
+            "CI-DCC":5,
+            "CCSA - DA":5,
+            "CCEN-DM":2,
+            "CI - DI":2,
+            "CCEN-DE":2,
+            "CCEN-DF":2,
+            "CCHLA - DF":2,
+            "CTDR - DGA":1
+         },
+         "situacao":"Desconhecida",
+         "excecao":""
+      },
+      "CI 103":{
+         "capacidade":60,
+         "tipo":"Sala",
+         "preferencias":{
+            "CI-DSC":5,
+            "CI-DCC":5,
+            "CCSA - DA":5,
+            "CCEN-DM":2,
+            "CI - DI":2,
+            "CCEN-DE":2,
+            "CCEN-DF":2,
+            "CCHLA - DF":2,
+            "CTDR - DGA":1
+         },
+         "situacao":"Desconhecida",
+         "excecao":""
+      },
+      "CI 104":{
+         "capacidade":28,
+         "tipo":"Sala",
+         "preferencias":{
+            "CI-DSC":5,
+            "CI-DCC":5,
+            "CCSA - DA":5,
+            "CCEN-DM":2,
+            "CI - DI":2,
+            "CCEN-DE":2,
+            "CCEN-DF":2,
+            "CCHLA - DF":2,
+            "CTDR - DGA":1
+         },
+         "situacao":"Desconhecida",
+         "excecao":""
+      }
+   },
+   "subjects":{
+      "1107259-04":{
+         "nome":"MATEMÁTICA DISCRETA",
+         "departamento":"CI-DCC",
+         "horario":"24M23",
+         "vagas":26,
+         "preferencias":{
+            "Sala":1,
+            "Laboratório":1,
+            "Lab Hardware":1,
+            "indefinido":1
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1107259-02":{
+         "nome":"MATEMÁTICA DISCRETA",
+         "departamento":"CI-DCC",
+         "horario":"24M45",
+         "vagas":65,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0036-02":{
+         "nome":"ARQUITETURA DE COMPUTADORES I",
+         "departamento":"CI - DI",
+         "horario":"35T23",
+         "vagas":60,
+         "preferencias":{
+            "Sala":1,
+            "Laboratório":1,
+            "Lab Hardware":1,
+            "indefinido":1
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1107191-01":{
+         "nome":"INTRODUCAO A INTELIGENCIA ARTIFICIAL",
+         "departamento":"CI - DI",
+         "horario":"35M45",
+         "vagas":66,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1107206-02":{
+         "nome":"PESQUISA APLICADA A COMPUTACAO",
+         "departamento":"CI - DI",
+         "horario":"6T345",
+         "vagas":62,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0024-01":{
+         "nome":"ELETRICIDADE E CIRCUITOS PARA COMPUTAÇÃO II",
+         "departamento":"CI-DSC",
+         "horario":"35M23",
+         "vagas":54,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0025-01":{
+         "nome":"MATERIAIS PARA MICRO E NANO TECNOLOGIA",
+         "departamento":"CI-DSC",
+         "horario":"6M2345",
+         "vagas":60,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1103178-10":{
+         "nome":"CÁLCULO DIFERENCIAL E INTEGRAL II",
+         "departamento":"CCEN-DM",
+         "horario":"24T45",
+         "vagas":59,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "5102007-01":{
+         "nome":"PESQUISA OPERACIONAL",
+         "departamento":"CI-DCC",
+         "horario":"24T23",
+         "vagas":60,
+         "preferencias":{
+            "Laboratório":10,
+            "Sala":1,
+            "Lab Hardware":1,
+            "indefinido":1
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1107186-02":{
+         "nome":"ESTRUTURA DE DADOS",
+         "departamento":"CI - DI",
+         "horario":"35T45",
+         "vagas":65,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1103232-09":{
+         "nome":"CÁLCULO DIFERENCIAL E INTEGRAL III",
+         "departamento":"CCEN-DM",
+         "horario":"24T45",
+         "vagas":60,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0032-01":{
+         "nome":"REDES SEM FIO",
+         "departamento":"CI-DSC",
+         "horario":"35T45",
+         "vagas":32,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDCOC0114-01":{
+         "nome":"SÉRIES TEMPORAIS",
+         "departamento":"CI-DCC",
+         "horario":"24M23",
+         "vagas":37,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDCOC0102-01":{
+         "nome":"TEORIA DAS PROBABILIDADES",
+         "departamento":"CI-DCC",
+         "horario":"24T23",
+         "vagas":30,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDCOC0076-02":{
+         "nome":"ANÁLISE E PROJETO DE ALGORITMOS",
+         "departamento":"CI-DCC",
+         "horario":"35T23",
+         "vagas":29,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0055-01":{
+         "nome":"INTRODUÇÃO AO PROCESSAMENTO DIGITAL DE IMAGENS",
+         "departamento":"CI-DSC",
+         "horario":"24M45",
+         "vagas":60,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1107136-06-[3M45]":{
+         "nome":"INTRODUÇÃO A PROGRAMAÇÃO",
+         "departamento":"CI - DI",
+         "horario":"3M45",
+         "vagas":45,
+         "preferencias":{
+            "Laboratório":10,
+            "Lab Hardware":1,
+            "indefinido":1,
+            "Sala":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDCOC0101-02-[5M45]":{
+         "nome":"PROGRAMAÇÃO ORIENTADA A OBJETOS",
+         "departamento":"CI-DCC",
+         "horario":"5M45",
+         "vagas":30,
+         "preferencias":{
+            "Laboratório":10,
+            "Sala":1,
+            "Lab Hardware":1,
+            "indefinido":1
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1107180-02":{
+         "nome":"BANCO DE DADOS I",
+         "departamento":"CI - DI",
+         "horario":"24M23",
+         "vagas":70,
+         "preferencias":{
+            "Laboratório":10,
+            "Lab Hardware":1,
+            "indefinido":1,
+            "Sala":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1107136-05":{
+         "nome":"INTRODUÇÃO A PROGRAMAÇÃO",
+         "departamento":"CI - DI",
+         "horario":"35M23",
+         "vagas":54,
+         "preferencias":{
+            "Laboratório":10,
+            "Lab Hardware":1,
+            "indefinido":1,
+            "Sala":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDINF0101-01":{
+         "nome":"LABORATÓRIO DE INTRODUÇÃO A PROGRAMAÇÃO",
+         "departamento":"CI - DI",
+         "horario":"24T23",
+         "vagas":53,
+         "preferencias":{
+            "Laboratório":10,
+            "Lab Hardware":1,
+            "indefinido":1,
+            "Sala":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1107148-02":{
+         "nome":"LINGUAGEM DE PROGRAMAÇÃO II",
+         "departamento":"CI - DI",
+         "horario":"24M45",
+         "vagas":48,
+         "preferencias":{
+            "Laboratório":10,
+            "Lab Hardware":1,
+            "indefinido":1,
+            "Sala":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1107202-01":{
+         "nome":"METODOS DE PROJETO DE SOFTWARE",
+         "departamento":"CI - DI",
+         "horario":"35T45",
+         "vagas":34,
+         "preferencias":{
+            "Laboratório":10,
+            "Lab Hardware":1,
+            "indefinido":1,
+            "Sala":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDCOC0088-01":{
+         "nome":"PROGRAMAÇÃO ESTRUTURADA",
+         "departamento":"CI-DCC",
+         "horario":"35T23",
+         "vagas":33,
+         "preferencias":{
+            "Laboratório":10,
+            "Sala":1,
+            "Lab Hardware":1,
+            "indefinido":1
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDCOC0098-01":{
+         "nome":"BIG DATA",
+         "departamento":"CI-DCC",
+         "horario":"6M2345",
+         "vagas":25,
+         "preferencias":{
+            "Laboratório":10,
+            "Sala":1,
+            "Lab Hardware":1,
+            "indefinido":1
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1107136-06-[5M45]":{
+         "nome":"INTRODUÇÃO A PROGRAMAÇÃO",
+         "departamento":"CI - DI",
+         "horario":"5M45",
+         "vagas":45,
+         "preferencias":{
+            "Laboratório":10,
+            "Lab Hardware":1,
+            "indefinido":1,
+            "Sala":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDCOC0101-02-[3M45]":{
+         "nome":"PROGRAMAÇÃO ORIENTADA A OBJETOS",
+         "departamento":"CI-DCC",
+         "horario":"3M45",
+         "vagas":30,
+         "preferencias":{
+            "Laboratório":10,
+            "Sala":1,
+            "Lab Hardware":1,
+            "indefinido":1
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1107128-02":{
+         "nome":"ENGENHARIA DE SOFTWARE",
+         "departamento":"CI - DI",
+         "horario":"24T45",
+         "vagas":65,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "5102009-01":{
+         "nome":"ALGEBRA LINEAR COMPUTACIONAL",
+         "departamento":"CI-DCC",
+         "horario":"24M45",
+         "vagas":40,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1107128-01":{
+         "nome":"ENGENHARIA DE SOFTWARE",
+         "departamento":"CI - DI",
+         "horario":"24M23",
+         "vagas":65,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0068-02":{
+         "nome":"SISTEMAS OPERACIONAIS I",
+         "departamento":"CI-DSC",
+         "horario":"35T23",
+         "vagas":60,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1103118-18":{
+         "nome":"CÁLCULO VETORIAL E GEOMETRIA ANALÍTICA",
+         "departamento":"CCEN-DM",
+         "horario":"35M23",
+         "vagas":47,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "DINF00048-01":{
+         "nome":"ESTRUTURAS DE DADOS E ALGORITMOS II",
+         "departamento":"CI - DI",
+         "horario":"35T45",
+         "vagas":50,
+         "preferencias":{
+            "Sala":10,
+            "Lab Hardware":0,
+            "indefinido":0,
+            "Laboratório":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDCOC0089-01":{
+         "nome":"INTRODUÇÃO À CIÊNCIA DE DADOS",
+         "departamento":"CI-DCC",
+         "horario":"24T23",
+         "vagas":38,
+         "preferencias":{
+            "Laboratório":10,
+            "Sala":1,
+            "Lab Hardware":1,
+            "indefinido":1
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDCOC0093-01":{
+         "nome":"MÉTODOS MATEMÁTICOS I",
+         "departamento":"CI-DCC",
+         "horario":"35M45",
+         "vagas":19,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1103177-19":{
+         "nome":"CÁLCULO DIFERENCIAL E INTEGRAL I",
+         "departamento":"CCEN-DM",
+         "horario":"24M23",
+         "vagas":59,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1103179-11":{
+         "nome":"INTRODUÇÃO À ÁLGEBRA LINEAR",
+         "departamento":"CCEN-DM",
+         "horario":"35T45",
+         "vagas":60,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1103179-10":{
+         "nome":"INTRODUÇÃO À ÁLGEBRA LINEAR",
+         "departamento":"CCEN-DM",
+         "horario":"35M23",
+         "vagas":60,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0036-01":{
+         "nome":"ARQUITETURA DE COMPUTADORES I",
+         "departamento":"CI-DSC",
+         "horario":"35T23",
+         "vagas":60,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1107201-01":{
+         "nome":"METODOLOGIA DO TRABALHO CIENTIFICO",
+         "departamento":"CI - DI",
+         "horario":"2T234",
+         "vagas":32,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1107032-1":{
+         "nome":"REDES DE COMPUTADORES",
+         "departamento":"PPGI",
+         "horario":"24M45",
+         "vagas":5,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDCOC0104-02":{
+         "nome":"INTRODUÇÃO A INTELIGÊNCIA ARTIFICIAL",
+         "departamento":"CI-DCC",
+         "horario":"35M23",
+         "vagas":17,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDINF0133-01":{
+         "nome":"PROCESSAMENTO DE LINGUAGEM NATURAL",
+         "departamento":"CI - DI",
+         "horario":"35M45",
+         "vagas":26,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0083-01":{
+         "nome":"TRABALHO INDIVIDUAL EM INTERAÇÃO HOMEM-MÁQUINA",
+         "departamento":"CI-DSC",
+         "horario":"6T2345",
+         "vagas":20,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0054-01":{
+         "nome":"INTRODUÇÃO À TEORIA DA INFORMAÇÃO",
+         "departamento":"CI-DSC",
+         "horario":"24M23",
+         "vagas":6,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1107019-1":{
+         "nome":"ENGENHARIA DE SOFTWARE",
+         "departamento":"PPGI",
+         "horario":"24T23",
+         "vagas":4,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0026-01":{
+         "nome":"ELETRONICA APLICADA I",
+         "departamento":"CI-DSC",
+         "horario":"35T23",
+         "vagas":21,
+         "preferencias":{
+            "Lab Hardware":10,
+            "indefinido":1,
+            "Laboratório":0,
+            "Sala":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0021-01":{
+         "nome":"CIRCUITOS LOGICOS I",
+         "departamento":"CI-DSC",
+         "horario":"24M45",
+         "vagas":39,
+         "preferencias":{
+            "Laboratório":10,
+            "Sala":1,
+            "Lab Hardware":1,
+            "indefinido":1
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0040-01":{
+         "nome":"CONCEPÇÃO ESTRUTURADA DE CIRCUITOS INTEGRADOS",
+         "departamento":"CI-DSC",
+         "horario":"35M23",
+         "vagas":21,
+         "preferencias":{
+            "Lab Hardware":10,
+            "Sala":1,
+            "indefinido":1,
+            "Laboratório":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "5101003-01":{
+         "nome":"MICROCONTROLADORES",
+         "departamento":"CI-DSC",
+         "horario":"35M45",
+         "vagas":30,
+         "preferencias":{
+            "Lab Hardware":10,
+            "indefinido":1,
+            "Laboratório":0,
+            "Sala":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1107217-01":{
+         "nome":"TOP ESP EM INTELIGENCIA ARTIFICIAL",
+         "departamento":"CI - DI",
+         "horario":"35T23",
+         "vagas":20,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDCOC0076-03":{
+         "nome":"ANÁLISE E PROJETO DE ALGORITMOS",
+         "departamento":"CI-DCC",
+         "horario":"35T45",
+         "vagas":50,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1107186-01":{
+         "nome":"ESTRUTURA DE DADOS",
+         "departamento":"CI - DI",
+         "horario":"35M23",
+         "vagas":65,
+         "preferencias":{
+            "Sala":10,
+            "Lab Hardware":0,
+            "indefinido":0,
+            "Laboratório":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDINF0107-01":{
+         "nome":"INTRODUÇÃO A PROGRAMAÇÃO PARA ENGENHARIA DE COMPUTAÇÃO",
+         "departamento":"CI - DI",
+         "horario":"24M45",
+         "vagas":51,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDCOC0090-01":{
+         "nome":"OTIMIZAÇÃO NÃO-LINEAR",
+         "departamento":"CI-DCC",
+         "horario":"24T23",
+         "vagas":17,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDCOC0081-01":{
+         "nome":"TEORIA DA COMPUTAÇÃO",
+         "departamento":"CI-DCC",
+         "horario":"35M45",
+         "vagas":60,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDCOC0092-01-[3T23]":{
+         "nome":"APRENDIZAGEM DE MÁQUINA",
+         "departamento":"CI-DCC",
+         "horario":"3T23",
+         "vagas":22,
+         "preferencias":{
+            "Laboratório":10,
+            "Sala":1,
+            "Lab Hardware":1,
+            "indefinido":1
+         },
+         "exigencia":"Nenhuma"
+      },
+      "SINFO0075-1":{
+         "nome":"METODOLOGIA DA PESQUISA CIENTÍFICA",
+         "departamento":"PPGI",
+         "horario":"6T2345",
+         "vagas":14,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDCOC0105-01":{
+         "nome":"EQUAÇÕES DIFERENCIAIS ORDINÁRIAS",
+         "departamento":"CI-DCC",
+         "horario":"35M45",
+         "vagas":15,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0053-01":{
+         "nome":"INTRODUÇÃO À MICROELETRÔNICA",
+         "departamento":"CI-DSC",
+         "horario":"35T23",
+         "vagas":20,
+         "preferencias":{
+            "Sala":10,
+            "Lab Hardware":0,
+            "Laboratório":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0023-01":{
+         "nome":"ELETRICIDADE E CIRCUITOS PARA COMPUTAÇÃO I",
+         "departamento":"CI-DSC",
+         "horario":"35M23",
+         "vagas":30,
+         "preferencias":{
+            "Laboratório":10,
+            "Sala":1,
+            "Lab Hardware":1,
+            "indefinido":1
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0023-02":{
+         "nome":"ELETRICIDADE E CIRCUITOS PARA COMPUTAÇÃO I",
+         "departamento":"CI-DSC",
+         "horario":"35T45",
+         "vagas":28,
+         "preferencias":{
+            "Laboratório":10,
+            "Sala":1,
+            "Lab Hardware":1,
+            "indefinido":1
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1902039-02":{
+         "nome":"EMPREENDEDORISMO",
+         "departamento":"CTDR - DGA",
+         "horario":"5T345",
+         "vagas":13,
+         "preferencias":{
+            "Sala":1,
+            "Laboratório":1,
+            "Lab Hardware":1,
+            "indefinido":1
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDCOC0100-01":{
+         "nome":"PESQUISA APLICADA À CIÊNCIA DE DADOS",
+         "departamento":"CI-DCC",
+         "horario":"3T234",
+         "vagas":21,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDADM0110-02":{
+         "nome":"SISTEMAS DE INFORMAÇÃO NAS ORGANIZAÇÕES",
+         "departamento":"CCSA - DA",
+         "horario":"4T2345",
+         "vagas":52,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1107201-02":{
+         "nome":"METODOLOGIA DO TRABALHO CIENTIFICO",
+         "departamento":"CI - DI",
+         "horario":"3T456",
+         "vagas":47,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "5102006-01":{
+         "nome":"CÁLCULO  DAS PROBABILIDADES I",
+         "departamento":"CI-DCC",
+         "horario":"35M45",
+         "vagas":41,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDCOC0094-01":{
+         "nome":"APRENDIZADO PROFUNDO",
+         "departamento":"CI-DCC",
+         "horario":"35T23",
+         "vagas":13,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDINF0106-01":{
+         "nome":"COMPUTADORES E SOCIEDADE",
+         "departamento":"CI - DI",
+         "horario":"24M45",
+         "vagas":60,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0064-01":{
+         "nome":"SINAIS E SISTEMAS DINÂMICOS",
+         "departamento":"CI-DSC",
+         "horario":"24M23",
+         "vagas":60,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0027-01":{
+         "nome":"ELETRONICA APLICADA II",
+         "departamento":"CI-DSC",
+         "horario":"24T23",
+         "vagas":23,
+         "preferencias":{
+            "Lab Hardware":10,
+            "indefinido":1,
+            "Laboratório":0,
+            "Sala":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0062-03":{
+         "nome":"REDES DE COMPUTADORES I",
+         "departamento":"CI-DSC",
+         "horario":"24M45",
+         "vagas":40,
+         "preferencias":{
+            "Sala":1,
+            "Laboratório":1,
+            "Lab Hardware":1
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0076-01":{
+         "nome":"TÓPICOS ESPECIAIS EM PROCESSAMENTO DIGITAL DE SINAIS",
+         "departamento":"CI-DSC",
+         "horario":"35T23",
+         "vagas":60,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1101171-01":{
+         "nome":"FÍSICA APLICADA À COMPUTAÇÃO I",
+         "departamento":"CCEN-DF",
+         "horario":"24M23",
+         "vagas":80,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "5101001-01":{
+         "nome":"AVALIAÇÃO DE DESEMPENHO DE SISTEMAS OPERACIONAIS",
+         "departamento":"CI-DSC",
+         "horario":"24T23",
+         "vagas":33,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1103118-17":{
+         "nome":"CÁLCULO VETORIAL E GEOMETRIA ANALÍTICA",
+         "departamento":"CCEN-DM",
+         "horario":"35T23",
+         "vagas":45,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1103177-20":{
+         "nome":"CÁLCULO DIFERENCIAL E INTEGRAL I",
+         "departamento":"CCEN-DM",
+         "horario":"24M45",
+         "vagas":46,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1103178-11":{
+         "nome":"CÁLCULO DIFERENCIAL E INTEGRAL II",
+         "departamento":"CCEN-DM",
+         "horario":"24T45",
+         "vagas":60,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1107120-01":{
+         "nome":"COMPUTADORES E SOCIEDADE",
+         "departamento":"CI - DI",
+         "horario":"5M23",
+         "vagas":53,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "DINF00046-01":{
+         "nome":"INTRODUÇÃO À CIÊNCIA DA COMPUTAÇÃO",
+         "departamento":"CI - DI",
+         "horario":"35M45",
+         "vagas":44,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "DINF00045-01":{
+         "nome":"METODOLOGIA DO TRABALHO CIENTÍFICO PARA CIÊNCIA DA COMPUTAÇÃO",
+         "departamento":"CI - DI",
+         "horario":"6M23",
+         "vagas":64,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "DINF00056-01":{
+         "nome":"PESQUISA APLICADA À COMPUTAÇÃO",
+         "departamento":"CI - DI",
+         "horario":"6M45",
+         "vagas":65,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1107259-03":{
+         "nome":"MATEMÁTICA DISCRETA",
+         "departamento":"CI-DCC",
+         "horario":"24M23",
+         "vagas":65,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1108100-09":{
+         "nome":"CÁLCULO DAS PROBABILIDADES E ESTATÍSTICA I",
+         "departamento":"CCEN-DE",
+         "horario":"35T23",
+         "vagas":32,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0062-02":{
+         "nome":"REDES DE COMPUTADORES I",
+         "departamento":"CI-DSC",
+         "horario":"35M23",
+         "vagas":60,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1107137-01":{
+         "nome":"INTRODUCAO AO COMPUTADOR",
+         "departamento":"CI - DI",
+         "horario":"24M45",
+         "vagas":40,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDCOC0072-01":{
+         "nome":"CALCULO NUMERICO",
+         "departamento":"CI-DCC",
+         "horario":"35M45",
+         "vagas":70,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDINF0108-01":{
+         "nome":"LINGUAGEM DE PROGRAMAÇÃO I",
+         "departamento":"CI - DI",
+         "horario":"35M45",
+         "vagas":45,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0039-01":{
+         "nome":"CIRCUITOS LÓGICOS",
+         "departamento":"CI-DSC",
+         "horario":"246T23",
+         "vagas":6,
+         "preferencias":{
+            "Laboratório":10,
+            "Sala":1,
+            "Lab Hardware":1,
+            "indefinido":1
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0046-01":{
+         "nome":"FÍSICA EXPERIMENTAL PARA COMPUTAÇÃO",
+         "departamento":"CI-DSC",
+         "horario":"3T23",
+         "vagas":30,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0052-01":{
+         "nome":"INTRODUÇÃO À MECÂNICA DOS FLUÍDOS",
+         "departamento":"CI-DSC",
+         "horario":"4M45",
+         "vagas":27,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDCOC0092-01-[5T23]":{
+         "nome":"APRENDIZAGEM DE MÁQUINA",
+         "departamento":"CI-DCC",
+         "horario":"5T23",
+         "vagas":22,
+         "preferencias":{
+            "Laboratório":10,
+            "Sala":1,
+            "Lab Hardware":1,
+            "indefinido":1
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0081-01":{
+         "nome":"SISTEMAS EMBARCADOS I",
+         "departamento":"CI-DSC",
+         "horario":"35T23",
+         "vagas":12,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0035-01":{
+         "nome":"ARQUITETURA DE COMPUTADORES",
+         "departamento":"CI-DSC",
+         "horario":"35M45",
+         "vagas":29,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0037-01":{
+         "nome":"ARQUITETURA DE COMPUTADORES II",
+         "departamento":"CI-DSC",
+         "horario":"24M23",
+         "vagas":26,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1101172-01":{
+         "nome":"FÍSICA APLICADA À COMPUTAÇÃO II",
+         "departamento":"CCEN-DF",
+         "horario":"24T23",
+         "vagas":13,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1402240-05":{
+         "nome":"INTRODUÇÃO À FILOSOFIA",
+         "departamento":"CCHLA - DF",
+         "horario":"36M23",
+         "vagas":5,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDCOC0075-01":{
+         "nome":"INTELIGÊNCIA COMPUTACIONAL",
+         "departamento":"CI-DCC",
+         "horario":"35T45",
+         "vagas":13,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0051-02":{
+         "nome":"INTRODUÇÃO À COMPUTAÇÃO GRÁFICA",
+         "departamento":"CI-DSC",
+         "horario":"24M23",
+         "vagas":32,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0022-02":{
+         "nome":"CIRCUITOS LOGICOS II",
+         "departamento":"CI-DSC",
+         "horario":"35T23",
+         "vagas":58,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1107148-01":{
+         "nome":"LINGUAGEM DE PROGRAMAÇÃO II",
+         "departamento":"CI - DI",
+         "horario":"24M45",
+         "vagas":21,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDCOC0101-01":{
+         "nome":"PROGRAMAÇÃO ORIENTADA A OBJETOS",
+         "departamento":"CI-DCC",
+         "horario":"35M45",
+         "vagas":31,
+         "preferencias":{
+            "Laboratório":10,
+            "Sala":1,
+            "Lab Hardware":1,
+            "indefinido":1
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDCOC0091-01":{
+         "nome":"TEORIA DOS GRAFOS APLICADA",
+         "departamento":"CI-DCC",
+         "horario":"24T45",
+         "vagas":31,
+         "preferencias":{
+            "Laboratório":10,
+            "Sala":1,
+            "Lab Hardware":1,
+            "indefinido":1
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDINF0102-01":{
+         "nome":"LABORATORIO DE LINGUAGEM DE PROGRAMAÇÃO I",
+         "departamento":"CI - DI",
+         "horario":"24T23",
+         "vagas":42,
+         "preferencias":{
+            "Laboratório":10,
+            "Lab Hardware":1,
+            "indefinido":1,
+            "Sala":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDCOC0096-01":{
+         "nome":"VISUALIZAÇÃO DE DADOS",
+         "departamento":"CI-DCC",
+         "horario":"35M23",
+         "vagas":37,
+         "preferencias":{
+            "Laboratório":10,
+            "Sala":1,
+            "Lab Hardware":1,
+            "indefinido":1
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1204115-05":{
+         "nome":"ADMINISTRAÇÃO DE EMPRESAS",
+         "departamento":"CCSA - DA",
+         "horario":"5M1  24T23",
+         "vagas":10,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0065-01":{
+         "nome":"SISTEMAS E CONTROLE DE AUTOMAÇÃO",
+         "departamento":"CI-DSC",
+         "horario":"35M45",
+         "vagas":17,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDCOC0097-01":{
+         "nome":"MINERAÇÃO ESTATÍSTICA DE DADOS",
+         "departamento":"CI-DCC",
+         "horario":"35T23",
+         "vagas":9,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1204156-01":{
+         "nome":"SISTEMA DE INFORMAÇÃO E DECISÃO",
+         "departamento":"CCSA - DA",
+         "horario":"24M45",
+         "vagas":18,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1108183-01":{
+         "nome":"MODELOS PROBABILÍSTICOS PARA A COMPUTAÇÃO",
+         "departamento":"CI - DI",
+         "horario":"24M23",
+         "vagas":24,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDCOC0095-01":{
+         "nome":"ANÁLISE MULTIVARIADA E APRENDIZAGEM NÃO SUPERVISIONADO",
+         "departamento":"CI-DCC",
+         "horario":"35T45",
+         "vagas":11,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1107248-01":{
+         "nome":"INTROD À ENGENHARIA DE COMPUTAÇÃO",
+         "departamento":"CI-DSC",
+         "horario":"24T45",
+         "vagas":43,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1107055-1":{
+         "nome":"ESTRUTURA DE DADOS E COMPLEXIDADE DE ALGORITMOS",
+         "departamento":"PPGI",
+         "horario":"35M45",
+         "vagas":9,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDCOC0106 / DSCO00023-01":{
+         "nome":"EMPREENDEDORISMO / INOVAÇÃO DE BASE CIENTÍFICA-TECNOLÓGICA E EMPREENDEDORISMO",
+         "departamento":"CI-DCC",
+         "horario":"6M2345",
+         "vagas":60,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1103118-19":{
+         "nome":"CÁLCULO VETORIAL E GEOMETRIA ANALÍTICA",
+         "departamento":"CCEN-DM",
+         "horario":"35T23",
+         "vagas":48,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0043-01":{
+         "nome":"CONSTRUÇÃO DE COMPILADORES I",
+         "departamento":"CI-DSC",
+         "horario":"24T23",
+         "vagas":32,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1107184-01":{
+         "nome":"ESPECIFICACAO DE REQUISITOS DE SOFTWARE",
+         "departamento":"CI - DI",
+         "horario":"35M23",
+         "vagas":49,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1103177-18":{
+         "nome":"CÁLCULO DIFERENCIAL E INTEGRAL I",
+         "departamento":"CCEN-DM",
+         "horario":"24M23",
+         "vagas":42,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1107180-01":{
+         "nome":"BANCO DE DADOS I",
+         "departamento":"CI - DI",
+         "horario":"24M45",
+         "vagas":70,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDCOC0076-01":{
+         "nome":"ANÁLISE E PROJETO DE ALGORITMOS",
+         "departamento":"CI-DCC",
+         "horario":"35T45",
+         "vagas":55,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDCOC0107-01":{
+         "nome":"INFERÊNCIA ESTATÍSTICA",
+         "departamento":"CI-DCC",
+         "horario":"24M23",
+         "vagas":21,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDCOC0103-01":{
+         "nome":"METÓDOS NUMÉRICOS I",
+         "departamento":"CI-DCC",
+         "horario":"24T23",
+         "vagas":10,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1103232-08":{
+         "nome":"CÁLCULO DIFERENCIAL E INTEGRAL III",
+         "departamento":"CCEN-DM",
+         "horario":"24T45",
+         "vagas":17,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "DSCO00024-02":{
+         "nome":"INTERAÇÃO HUMANO-COMPUTADOR",
+         "departamento":"CI-DSC",
+         "horario":"35T23",
+         "vagas":10,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "GDSCO0059-01":{
+         "nome":"MECÂNICA PARA ENGENHARIA DA COMPUTAÇÃO",
+         "departamento":"CI-DSC",
+         "horario":"24M45",
+         "vagas":22,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1103180-08":{
+         "nome":"SÉRIES E EQUAÇÕES DIFERENCIAIS ORDINÁRIAS",
+         "departamento":"CCEN-DM",
+         "horario":"35M23",
+         "vagas":26,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      },
+      "1107205-01":{
+         "nome":"PARADIGMAS DE LINGUAGENS DE PROGRAMAÇÃO",
+         "departamento":"CI - DI",
+         "horario":"35M45",
+         "vagas":9,
+         "preferencias":{
+            "Sala":10,
+            "Laboratório":0,
+            "Lab Hardware":0,
+            "indefinido":0
+         },
+         "exigencia":"Nenhuma"
+      }
+   },
+   "prealloc":{
+      
+   }
+}

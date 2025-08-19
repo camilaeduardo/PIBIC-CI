@@ -1,0 +1,92 @@
+import pandas as pd
+import copy
+
+from turma import Turma
+from sala import Sala
+
+class Data:
+    def __init__(self):
+       self.turmas = []
+       self.salas = []
+       self.professores_turmas = []
+       self.nomes_professores = []
+       self.professores_index = dict()
+       self.id_turmas_professores = dict()
+       self.prioridade_manha = True
+    
+    def load(self):
+        self.load_turmas()
+        self.load_salas()
+        
+    def load_turmas(self):
+        dados_turmas = pd.ExcelFile('Dados/Dados_CI.xlsx').parse('Turmas')  
+
+        # dados_turmas['Horários Proibidos'] = dados_turmas['Horários Proibidos'].fillna('')  
+
+        dados_turmas['Professor'] = dados_turmas['Professor'].apply(lambda x: x.split('/')) 
+
+        dados_turmas['Indice'] = dados_turmas.index
+        
+        for _, row in dados_turmas.iterrows():
+            cursos = row['Cursos'].split('/')
+
+            for i in range(len(cursos)):
+                curso = cursos[i].split('(')
+                curso[0] = curso[0].rstrip()
+                curso[1] = int(curso[1].split(')')[0])
+                cursos[i] = tuple(curso)
+
+            turma = Turma(row['Codigo'], row['Turma'], row['Nome'], row['Professor'], row['Creditos'], row['Discentes'], cursos, row['Sala'], row['Indice'])
+            self.turmas.append(turma)
+
+        professores = dados_turmas['Professor'].tolist()
+
+        professores = [professor for sub_professor in professores for professor in sub_professor]
+        
+        self.nomes_professores = list(set(professores))
+
+        for i in range(len(self.nomes_professores)):
+            self.professores_index[self.nomes_professores[i]] = i
+
+
+        dados_explode = dados_turmas.explode('Professor').drop_duplicates()
+
+        self.id_turmas_professores = dados_explode.groupby('Professor')['Indice'].apply(list).to_dict()
+
+        self.tipos_turma = [[turma.index for turma in self.turmas if turma.sala == 'Normal'], [turma.index for turma in self.turmas if turma.sala == 'Lab']]
+
+    def load_salas(self):
+        dados_salas = pd.ExcelFile('Dados/Dados_CI.xlsx').parse('Salas')
+
+        dados_salas['Indice'] = dados_salas.index
+
+        for _, row in dados_salas.iterrows():
+            sala = Sala(row['Tipo'], row['Capacidade'], row['Quantidade'], row['Nome'], row['Indice'])
+            self.salas.append(sala)
+
+        self.tipos_sala = [[sala.index for sala in self.salas if sala.tipo == 'Sala'], [sala.index for sala in self.salas if sala.tipo == 'Laboratório']]
+
+    def get_info_cursos(self):
+        cursos = ['CIÊNCIA DA COMPUTAÇÃO', 'ENGENHARIA DA COMPUTAÇÃO', 'CIÊNCIA DE DADOS E INTELIGÊNCIA ARTIFICIAL']
+        periodos = [0,1,2,3,4,5,6,7,8,9,10]
+        self.turmas_cursos_periodos = {key: {key_2: [] for key_2 in periodos} for key in cursos}
+
+        for turma in self.turmas:
+            for curso, periodo in turma.cursos:
+                self.turmas_cursos_periodos[curso][periodo].append(turma.index)
+
+        copia_turmas_cursos = copy.deepcopy(self.turmas_cursos_periodos)
+
+        for curso, dict in copia_turmas_cursos.items():
+            for periodo, disciplinas in dict.items():
+                if len(disciplinas) == 0:
+                    self.turmas_cursos_periodos[curso].pop(periodo)
+
+    def set_prioridade_turno(self):
+        if self.prioridade_manha:
+            for curso in self.turmas_cursos_periodos.values():
+                for periodo, turmas in curso.items():
+                    turno_prioritario = 'T' if periodo % 2 == 0 else 'M'
+                    for id_turma in turmas:
+                        self.turmas[id_turma].turno_prioritario = turno_prioritario
+
