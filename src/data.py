@@ -12,7 +12,7 @@ class Data:
        self.nomes_professores = []
        self.professores_index = dict()
        self.id_turmas_professores = dict()
-       self.prioridade_manha = True
+       self.prioridade_manha = False
     
     def load(self):
         self.load_turmas()
@@ -84,9 +84,15 @@ class Data:
 
     def set_prioridade_turno(self):
         if self.prioridade_manha:
-            for curso in self.turmas_cursos_periodos.values():
-                for periodo, turmas in curso.items():
-                    turno_prioritario = 'T' if periodo % 2 == 0 else 'M'
-                    for id_turma in turmas:
-                        self.turmas[id_turma].turno_prioritario = turno_prioritario
+            turno = 'M'
+            other = 'T'
+        else:
+            turno = 'T'
+            other = 'M'
+
+        for curso in self.turmas_cursos_periodos.values():
+            for periodo, turmas in curso.items():
+                turno_prioritario = other if periodo % 2 == 0 else turno
+                for id_turma in turmas:
+                    self.turmas[id_turma].turno_prioritario = turno_prioritario
 

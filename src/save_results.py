@@ -90,6 +90,45 @@ class Save_Results():
                             matrix[j][i] += f"/{self.data.turmas[q].nome}({self.data.turmas[q].turma})"
 
         return matrix
+    
+    # def get_professor_matrix(self, professor):
+    #     matrix = np.full((16,5), np.nan, dtype=object)
+    #     turmas = self.data.id_turmas_professores[professor]
+
+    #     for q in turmas:
+    #         horario_sigaa = self.data.turmas[q].padrao_associado.horario.split()
+
+    #         for horario in horario_sigaa:
+    #             if "M" in horario:
+    #                 skip_horario = -1
+    #                 turno = "M"
+
+    #             elif "T" in horario:
+    #                 skip_horario = 5
+    #                 turno = "T"
+
+    #             else:
+    #                 skip_horario = 11
+    #                 turno = "N"
+
+    #             skip_dia = -2
+
+    #             horario = horario.split(turno)
+
+    #             lista = [list(horas) for horas in horario]
+    #             lista = [[int(el) for el in elemento] for elemento in lista]
+
+    #             lista[0] = [el + skip_dia for el in lista[0]]
+    #             lista[1] = [el + skip_horario for el in lista[1]]
+
+    #             for i in lista[0]:
+    #                 for j in lista[1]:
+    #                     if pd.isna(matrix[j][i]):
+    #                         matrix[j][i] = f"{self.data.turmas[q].nome}({self.data.turmas[q].turma})"
+    #                     else:
+    #                         matrix[j][i] += f"/{self.data.turmas[q].nome}({self.data.turmas[q].turma})"
+
+    #     return matrix
 
     def get_relacao_matrix(self):
         matrix = np.full((len(self.data.turmas), 7), '', dtype=object)
@@ -139,4 +178,13 @@ class Save_Results():
             matrix = self.get_relacao_matrix()
 
             df_matrix = pd.DataFrame(matrix, columns=colunas_relacao)
-            df_matrix.to_excel(writer, sheet_name='Relacao', index=False)        
+            df_matrix.to_excel(writer, sheet_name='Relacao', index=False)  
+
+        excel_file = 'Dados/Solucao_professores.xlsx'
+
+        with pd.ExcelWriter(excel_file, engine='openpyxl', mode='w') as writer:
+                for professor, turmas in self.data.id_turmas_professores.items():
+                    matrix = self.getMatrix(turmas)
+
+                    df_matrix = pd.DataFrame(matrix, columns = colunas_salas, index=linhas_salas)
+                    df_matrix.to_excel(writer, sheet_name=str(professor[:31]), index = True)      

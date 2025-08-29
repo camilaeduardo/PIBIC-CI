@@ -6,6 +6,7 @@ class Padrao2:
         self.peso = peso
         self.horario_quebrado = []
         self.set_turno()
+        self.set_used_days()
 
     def set_horario(self, horario):
         self.horario = horario
@@ -41,8 +42,10 @@ class Padrao2:
                     self.horario_quebrado.append(string)
 
     def set_used_days(self):
-        self.set_turno()
         self.used_days = list(self.horario.split(self.turno)[0])
+
+    def is_sexta(self):
+        return self.horario[0] == '6'
                     
     def __eq__(self, outro):
         return self.horario == outro.horario

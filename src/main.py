@@ -23,23 +23,25 @@ aux_data.get_ids_padroes_creditos()
 
 data.set_prioridade_turno()
 
-for padrao in aux_data.padroes:
-    print(padrao.id)
-    print(padrao.horario)
-    print(padrao.turno)
+aux_data.set_padroes_dias()
 
-# formulacao = Formulacao(data, aux_data)
+print(data.professores_index)
+print()
+print(data.id_turmas_professores)
 
-# formulacao.solve_model()
+formulacao = Formulacao(data, aux_data)
+# formulacao.save_model()
+formulacao.solve_model()
 
-# fim = time.time()
+fim = time.time()
 
-# formulacao.save()
+formulacao.save()
+formulacao.save_solution()
 
-# tempo = fim - inicio 
+tempo = fim - inicio 
 
-# print(f'tempo: {tempo:.6f}')
+print(f'tempo: {tempo:.6f}')
             
-# resultados = Save_Results(data, aux_data)
+resultados = Save_Results(data, aux_data)
 
-# resultados.write_excel()
+resultados.write_excel()

@@ -109,4 +109,16 @@ class auxData():
 
         for i in range(len(self.choque)):
             self.choque[i] = list(self.choque[i])
+
+    def set_padroes_dias(self):
+        self.padroes_dias = {}
+
+        for padrao in self.padroes:
+            for day in padrao.used_days:
+                day = int(day) - 2
+                if day not in self.padroes_dias:
+                    self.padroes_dias[day] = []
+
+                self.padroes_dias[day].append(padrao.id)
+
             
