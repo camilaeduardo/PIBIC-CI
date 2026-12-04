@@ -1,12 +1,14 @@
 import pandas as pd
 
-turmas = pd.ExcelFile('Dados/Dados_CI.xlsx').parse('Turmas')
+turmas = pd.ExcelFile('Dados/Dados_CI.xlsx').parse('Turmas_2023.2')
 salas = pd.ExcelFile('Dados/Dados_CI.xlsx').parse('Salas')
 
-# turmas = turmas[turmas['Creditos'].isin([2,4])]
+tamanhos = [0.2, 0.5, 0.7]
 
-turmas = turmas.sample(frac=0.2, random_state=42).sort_index()
+for tamanho in tamanhos:
 
-with pd.ExcelWriter('Dados/Dados_CI_filter.xlsx', engine='openpyxl') as writer:
-    turmas.to_excel(writer, sheet_name='Turmas', index=False)
-    salas.to_excel(writer, sheet_name='Salas', index=False)
+    turmas_amostra = turmas.sample(frac=tamanho, random_state=42).sort_index()
+
+    with pd.ExcelWriter(f'Dados/Dados_CI_{tamanho}.xlsx', engine='openpyxl') as writer:
+        turmas_amostra.to_excel(writer, sheet_name='Turmas_2023.2', index=False)
+        salas.to_excel(writer, sheet_name='Salas', index=False)

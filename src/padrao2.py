@@ -49,3 +49,17 @@ class Padrao2:
                     
     def __eq__(self, outro):
         return self.horario == outro.horario
+
+    def is_espelhado(self):
+        if self.creditos != 4:
+            return False
+
+        dias = self.horario.split(self.turno)[0]
+
+        if len(dias) < 2:
+            return False
+
+        dia_1 = int(dias[0])
+        dia_2 = int(dias[1])
+
+        return dia_2 - dia_1 == 2

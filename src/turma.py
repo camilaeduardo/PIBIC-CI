@@ -3,7 +3,7 @@ import copy
 from padrao2 import Padrao2
 
 class Turma:
-    def __init__(self, codigo, turma, nome, professor, creditos, discentes, cursos, sala, index):
+    def __init__(self, codigo, turma, nome, professor, creditos, discentes, cursos, sala, index, horario_atual):
         self.codigo = codigo
         self.turma = turma
         self.nome = nome
@@ -14,6 +14,8 @@ class Turma:
         self.sala = sala
         self.index = index
         self.turno_prioritario = None
+        self.horario_atual = horario_atual
+        self.padrao_atual = None
         # self.horarios_proibidos = Padrao2(horario=horarios_proibidos)
 
     def remove_horarios_proibidos(self):

@@ -10,19 +10,27 @@ class auxData():
         self.pesos = []
         self.data = data
 
-    def load(self):
-        self.load_padroes_por_credito()
+    def load(self, ano):
+        self.load_padroes_por_credito(ano)
         self.load_padroes()
         self.load_pesos()
 
     def load_padroes(self):
         self.padroes = [elemento for lista in self.padroes_por_credito for elemento in lista]
 
-    def load_padroes_por_credito(self):
+    def _get_semestre_anterior(self, ano):
+        ano, semestre = ano.split('.')
+
+        if int(semestre) == 2:
+            return f'{ano}.1'
+
+        return f'{int(ano)-1}.2'
+
+    def load_padroes_por_credito(self, ano):
         i = 0
         id = 0
         creditos = [2,3,4]
-        with open('Dados/Padroes_Por_Credito.txt', 'r') as f:
+        with open(f'Dados/Padroes_Por_Credito_{self._get_semestre_anterior(ano)}.txt', 'r') as f:
                 while True:
                     line = f.readline()
                     
@@ -121,4 +129,27 @@ class auxData():
 
                 self.padroes_dias[day].append(padrao.id)
 
-            
+    # def set_padrao_atual(self):
+    #     padroes_por_codigo = {}
+
+    #     for turma in self.data.turmas:
+    #         chave = (turma.codigo, frozenset(turma.cursos))
+
+    #         if chave not in padroes_por_codigo:
+    #             padroes_por_codigo[chave] = []
+
+    #         for padrao_id in self.ids_padroes_creditos[turma.creditos]:
+    #             if self.padroes[padrao_id].horario == turma.horario_atual:
+    #                 if padrao_id not in padroes_por_codigo[chave]:
+    #                     padroes_por_codigo[chave].append(padrao_id)
+
+    #     for turma in self.data.turmas:
+    #         chave = (turma.codigo, frozenset(turma.cursos))
+    #         turma.padrao_atual = padroes_por_codigo[chave].copy()
+
+    def set_padrao_atual(self):
+        for turma in self.data.turmas:
+            for padrao_id in self.ids_padroes_creditos[turma.creditos]:
+                if self.padroes[padrao_id].horario == turma.horario_atual:
+                    turma.padrao_atual = self.padroes[padrao_id]
+                    
